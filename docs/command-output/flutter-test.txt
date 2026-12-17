@@ -1,0 +1,19 @@
+$ flutter test
+00:00 +0: loading /tmp/m15110/firebase_mini_project/test/app_test.dart
+00:00 +0: /tmp/m15110/firebase_mini_project/test/app_test.dart: the demo authentication service signs the demo account in
+00:00 +1: /tmp/m15110/firebase_mini_project/test/app_test.dart: the demo authentication service rejects a wrong password
+00:00 +2: /tmp/m15110/firebase_mini_project/test/app_test.dart: the demo authentication service creates a new account and refuses a duplicate
+00:00 +3: /tmp/m15110/firebase_mini_project/test/app_test.dart: the profile repository saves a record and returns it from fetchAll
+00:00 +4: /tmp/m15110/firebase_mini_project/test/app_test.dart: the profile repository a record reads back from its Firestore map
+00:00 +5: /tmp/m15110/firebase_mini_project/test/app_test.dart: the screens a valid sign in opens the home screen
+00:01 +6: /tmp/m15110/firebase_mini_project/test/app_test.dart: the screens a wrong password shows the error banner and stays on the form
+00:01 +7: /tmp/m15110/firebase_mini_project/test/app_test.dart: the screens the form saves a profile and the display page lists it
+00:02 +8: /tmp/m15110/firebase_mini_project/test/app_test.dart: the screens the form refuses an age that is not a number
+00:03 +9: loading /tmp/m15110/firebase_mini_project/test/screenshots_test.dart
+00:03 +9: /tmp/m15110/firebase_mini_project/test/screenshots_test.dart: (setUpAll)
+00:03 +9: /tmp/m15110/firebase_mini_project/test/screenshots_test.dart: capture the login screen
+00:04 +10: /tmp/m15110/firebase_mini_project/test/screenshots_test.dart: capture the home screen after a sign in
+00:05 +11: /tmp/m15110/firebase_mini_project/test/screenshots_test.dart: capture the profile form
+00:05 +12: /tmp/m15110/firebase_mini_project/test/screenshots_test.dart: capture the saved profiles page
+00:05 +13: /tmp/m15110/firebase_mini_project/test/screenshots_test.dart: (tearDownAll)
+00:05 +13: All tests passed!
